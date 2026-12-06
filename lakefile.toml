@@ -1,0 +1,6 @@
+name = "foundra-payout-proof"
+version = "0.1.0"
+defaultTargets = ["FoundraPayoutProof"]
+
+[[lean_lib]]
+name = "FoundraPayoutProof"

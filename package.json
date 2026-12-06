@@ -1,0 +1,21 @@
+{
+  "name": "foundra-payout-trace",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "lake build && lake exe lean-svm build Foundra.Trace Foundra.Trace.payoutEntrypoint -o build/payout-trace.so --certify && lake exe lean-svm build FoundraReceiptAnchor Foundra.ReceiptAnchor.entrypoint -o build/receipt-anchor.so --certify",
+    "test": "node --test trace-smoke.mjs trace-canary-smoke.mjs fixtures.test.mjs",
+    "verify": "node trace-canary.mjs verify",
+    "generate": "node trace-canary.mjs run"
+  },
+  "devDependencies": {
+    "@solana-program/system": "0.14.0",
+    "@solana/kit": "8.0.0",
+    "litesvm": "1.6.3"
+  },
+  "license": "UNLICENSED",
+  "version": "0.1.0"
+}

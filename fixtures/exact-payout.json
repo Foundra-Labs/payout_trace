@@ -1,0 +1,68 @@
+{
+  "format": "foundra-trace/canary/v1",
+  "environment": "litesvm",
+  "plan": {
+    "format": "foundra-trace/canary/v1",
+    "anchorProgram": "84XEVjkrCkdmFYySYj3hPT44SBSTqWWDLVrN35SfVusM",
+    "anchorSha256": "46bf177cb74c5307513082efcd5df3fa5de472d54be93eac38985ae593042043",
+    "ruleSha256": "37501acadcef73b9f7a90c5f2ff6cdb3d25d4757b5c4882d40feff95a1eae747",
+    "accounts": {
+      "feePayer": "HhhsAWTSvcfWcoo9oS388rQes8Df1j2XFX7edEWJYm15",
+      "publisher": "B3zYw5Nia6ss3CasTVoLDdU1fQn3jccVywZ8egwKQ8fF",
+      "vault": "CTJohfqagtCWzb8r5suAF3gPZGgLsfwbdWUZFQ9j6C3A",
+      "recipient": "FSfteC6b1EvFTqtZVWNDSWBoptX5A2rp3g2qN6VizD8h",
+      "planReceipt": "5pX4NFSSVsn43ZFJ1E3DezazP41UbiCF8phsNjzoFFHA",
+      "evidenceReceipt": "Dv4sDsaiCZd3HG42NMkRU9Dv3jkXiD5F3QhVZhbdnf33"
+    },
+    "rule": {
+      "pot": "400000",
+      "winningStake": "120000",
+      "start": "0",
+      "stop": "120000"
+    }
+  },
+  "evidence": {
+    "traceId": "6696b6fc1b2ddff2be18dc35a6bc453398b092f539aaeb0e2cf2a5ca606db00e",
+    "planSignature": "3qGp77wW83edwwuUEaZ3HZPPKXPNthBZq8rrj8RkTmg1rzKmr1CcNTfNbmkF3Ja6eEWJiFXaPtFqZFgfHzzTPJ8Y",
+    "transferSignature": "3K7bQo9VWZsvpPW1f4QDRjCjC1n4UUUo3tNtSBr3mMTCdT5yAApTnTv5pW4aJ5puo4DReexvdytKZBvCxq68dzZJ",
+    "transferSlot": "473904002",
+    "amount": "400000",
+    "evaluation": {
+      "input": {
+        "pot": "400000",
+        "winningStake": "120000",
+        "start": "0",
+        "stop": "120000",
+        "vaultBefore": "20000000",
+        "vaultAfter": "19600000",
+        "recipientBefore": "20000000",
+        "recipientAfter": "20400000"
+      },
+      "expectedLamports": "400000",
+      "vaultDebitLamports": "400000",
+      "recipientCreditLamports": "400000",
+      "vaultMatches": true,
+      "recipientMatches": true,
+      "passed": true,
+      "computeUnits": 192
+    }
+  },
+  "evidenceSha256": "732fb8ca25dbc2c34a4c963a2f50c19983333348d72711e621cfa999463cb878",
+  "transactions": {
+    "commit": {
+      "slot": "473904001",
+      "signature": "3qGp77wW83edwwuUEaZ3HZPPKXPNthBZq8rrj8RkTmg1rzKmr1CcNTfNbmkF3Ja6eEWJiFXaPtFqZFgfHzzTPJ8Y",
+      "wire": "A42pl/S0UxAgPJY/X5T/wozL9qGKlutmuLXk11ZHJtpz5IfEztxCNAaJoX/4pGsEcpw69rP3Dj018Zcv+vU/BQkDKLb2pSmI5Q88bLmdMTp//R5SmdIuBb4HZbdw5Rv6TgZppx+ZsfD0CO4V/Go7T6PY3H2M9RBKBZ1PaWNYEF4JHhubpJKmT9E+C8Z1skootZSpJIw6rRFV6vNWpbo8pEvOUZIRMvR80ePMonPc6uhR+SvjXy5irIRRnK7eZuxiBYADAQIF+Cht5JQyisQNPDPdk80hIfne8MluLXMAOUJzZfVKknxHmwhPwHg4qfEc5YYjkbSSQQYkhj11DsOSeJSOa4FsUZVZGn9FM/jS2jUAHM0j5D9CL4brbZgdnRT5nqRAJDBeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABo6LwwVUR0Bi311tJ6DR+Mta+8i5FJ8MJoPng3ZIeFGDKnKoBD9M5climUrhN9NQoL/zAy6XGeKSNjjLxqv8yfAgMCAAE0AAAAAMCADwAAAAAASAAAAAAAAABo6LwwVUR0Bi311tJ6DR+Mta+8i5FJ8MJoPng3ZIeFGAQCAQIgZpa2/Bst3/K+GNw1prxFM5iwkvU5qusOLPKlymBtsA4A"
+    },
+    "transfer": {
+      "slot": "473904002",
+      "signature": "3K7bQo9VWZsvpPW1f4QDRjCjC1n4UUUo3tNtSBr3mMTCdT5yAApTnTv5pW4aJ5puo4DReexvdytKZBvCxq68dzZJ",
+      "wire": "AnOnkDmpr1/3Ckse1R8sQuTYrp/YmElajKmndlLezcZCyh+rfq3Hy9s5TZyA0uAMIfCGE5pTg6p2sBT25KQfTAUW9DZQLRD2gJD+2zv939kKKNQ1GChANl+W8p+b6VtNNPRNS0bqWGk0Ghb/6ciB4MSH/ysb2/eXAptVTG3qBv8IgAIAAgX4KG3klDKKxA08M92TzSEh+d7wyW4tcwA5QnNl9UqSfKotyiSodC23/x7jYSAJggHm25uc/QFYYpLXLbT4+9ox1pccVQ6UWGdLcrxiNuDbubqmxtgdXns2lix/MK7v6SYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVKU1qZKSEGTSTocWDaOHx8NbXdvJK7geQfqEBBBUSNJMVFG1a5xTCX5HoyCv0ySid+9E/Ili4eePBCdTeejDwCAwIBAgwCAAAAgBoGAAAAAAAEAFFmb3VuZHJhLXRyYWNlL3YxLzY2OTZiNmZjMWIyZGRmZjJiZTE4ZGMzNWE2YmM0NTMzOThiMDkyZjUzOWFhZWIwZTJjZjJhNWNhNjA2ZGIwMGUA"
+    },
+    "seal": {
+      "slot": "473904003",
+      "signature": "GoanhTqJR7H1q2XMsNCq7f84UywbMaYyxZ8XyMSqthBwKgMNpUeZAfYDCBXTCjpKETaaVLietJPxtHC1CTfE9oF",
+      "wire": "Aw2gxt29qnZiO1nbFaT5a8y0UTle2Vbd6BvQtsDtd+JuI8x8Gdq3Hgnh9Jzr9v+aAZ/izeExrpS6VEKQ2Hl8/gIG4gPyq/7fe2+0fJFr3YrsuJgysLl3//7ZgxZXyKFPRqWGlL/3sjwyrpbC5meeZWYWM/4LnYFOSvNlyxB6TYYM35rIbi8woEOWC1+sN0Cf/Ek0UeQ1KDoFVOi82jhRaXOEf0fTft1CYN2WFQ8aMNKm0C9EuW3Kd16wSQUtRi1QAoADAQIF+Cht5JQyisQNPDPdk80hIfne8MluLXMAOUJzZfVKkny/5GWthtjO3DxiDxFLslM/0iK95Lt2iAXK7PkkuMZEVpVZGn9FM/jS2jUAHM0j5D9CL4brbZgdnRT5nqRAJDBeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABo6LwwVUR0Bi311tJ6DR+Mta+8i5FJ8MJoPng3ZIeFGCHn2COCnCtq+gUWs6RScrC+6SpeRu/vztm+RFB1X+FNAgMCAAE0AAAAAMCADwAAAAAASAAAAAAAAABo6LwwVUR0Bi311tJ6DR+Mta+8i5FJ8MJoPng3ZIeFGAQCAQIgcy+4yiXbwsNKTJY6L1DBmYMzM0jXJxHmIc+pmUY8uHgA"
+    }
+  }
+}

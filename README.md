@@ -37,3 +37,9 @@ Generate fresh synthetic samples with `npm run generate -- build/trace-canaries`
 ## Source and permissions
 
 Copyright © 2026 Foundra Labs LLC. Foundra Labs LLC permits building and running this release to verify the published claims. [`FoundraReceiptAnchor.lean`](FoundraReceiptAnchor.lean) and [`client.mjs`](client.mjs) come from the public [Receipt Anchor repository](https://github.com/Foundra-Labs/receipt_anchor) and carry its [MIT notice](LICENSES/Receipt-Anchor-MIT.txt).
+
+## Contribute
+
+Open an issue to share a reproducibility result or propose a focused change in a pull request from your fork. Include the release tag or commit, the command you ran, and the expected and observed results. Use the instructions for [Payout Trace](#reproduce) or [Settlement Proof](https://github.com/Foundra-Labs/payout_trace/tree/settlement-proof-v0.2.0#reproduce). Use the release's published fixtures or public devnet records. Maintainers review pull requests and handle releases.
+
+Send vulnerability reports through the [security policy](SECURITY.md).

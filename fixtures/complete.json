@@ -1,0 +1,31 @@
+{
+  "pot": "10000003",
+  "totalWeight": "7",
+  "initialVault": "15000003",
+  "claims": [
+    {
+      "start": "0",
+      "stop": "1",
+      "vaultBefore": "15000003",
+      "vaultAfter": "13571432",
+      "recipientBefore": "5000000",
+      "recipientAfter": "6428571"
+    },
+    {
+      "start": "1",
+      "stop": "3",
+      "vaultBefore": "13571432",
+      "vaultAfter": "10714288",
+      "recipientBefore": "5000000",
+      "recipientAfter": "7857144"
+    },
+    {
+      "start": "3",
+      "stop": "7",
+      "vaultBefore": "10714288",
+      "vaultAfter": "5000000",
+      "recipientBefore": "5000000",
+      "recipientAfter": "10714288"
+    }
+  ]
+}

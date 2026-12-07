@@ -1,0 +1,15 @@
+name = "foundra-settlement-proof"
+version = "0.1.0"
+defaultTargets = ["FoundraSettlementProof", "verify-settlement"]
+
+[[require]]
+name = "foundra-payout-proof"
+git = "https://github.com/Foundra-Labs/payout_trace"
+rev = "1d32a960bc9c0a6cd9e5ac95e59f309775d44cc6"
+
+[[lean_lib]]
+name = "FoundraSettlementProof"
+
+[[lean_exe]]
+name = "verify-settlement"
+root = "VerifySettlement"

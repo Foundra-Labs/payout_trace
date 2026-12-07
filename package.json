@@ -1,0 +1,16 @@
+{
+  "name": "foundra-settlement-proof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test settlement-demo.test.mjs"
+  },
+  "devDependencies": {
+    "@solana-program/system": "0.14.0",
+    "@solana/kit": "8.0.0",
+    "litesvm": "1.6.3"
+  }
+}

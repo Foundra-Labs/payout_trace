@@ -4,10 +4,10 @@ open Lean Foundra.SettlementProof
 
 def main (args : List String) : IO UInt32 := do
   let [path] := args | do
-    IO.eprintln "Usage: verify-settlement <settlement.json>"
+    IO.eprintln "Usage: verify-settlement <settlement.json|->"
     return 2
   let decoded : Except String Settlement ← try
-    let input ← IO.FS.readFile path
+    let input ← if path = "-" then (← IO.getStdin).readToEnd else IO.FS.readFile path
     pure (Json.parse input >>= fromJson?)
   catch error =>
     pure (.error (toString error))
